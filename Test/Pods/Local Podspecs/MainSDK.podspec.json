@@ -1,0 +1,35 @@
+{
+  "name": "MainSDK",
+  "version": "0.1.0",
+  "summary": "Aggregation SDK.",
+  "description": "Main base SDK used by channel SDKs.",
+  "homepage": "https://example.com/mainsdk",
+  "license": {
+    "type": "MIT",
+    "text": "MIT"
+  },
+  "authors": {
+    "wjf": "wjf@example.com"
+  },
+  "platforms": {
+    "ios": "13.0"
+  },
+  "source": {
+    "path": "."
+  },
+  "source_files": [
+    "MainSDK.h",
+    "MainSDKTool.h",
+    "MainSDKTool.m"
+  ],
+  "public_header_files": [
+    "MainSDK.h",
+    "MainSDKTool.h"
+  ],
+  "requires_arc": true,
+  "dependencies": {
+    "CoreProtocolSDK": [
+      "~> 0.1.0"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+PODS:
+  - CoreProtocolSDK (0.1.0)
+  - MainSDK (0.1.0):
+    - CoreProtocolSDK (~> 0.1.0)
+
+DEPENDENCIES:
+  - CoreProtocolSDK (from `./CoreProtocolSDK`)
+  - MainSDK (from `./MainSDK`)
+
+EXTERNAL SOURCES:
+  CoreProtocolSDK:
+    :path: "./CoreProtocolSDK"
+  MainSDK:
+    :path: "./MainSDK"
+
+SPEC CHECKSUMS:
+  CoreProtocolSDK: 15c65bf573567f45b7557bf981f641a21bcdc0dc
+  MainSDK: 0a279331249f6baccba226465025349e93da188e
+
+PODFILE CHECKSUM: a895e280f936ba905462be6e237cc5dad194f3a9
+
+COCOAPODS: 1.16.2

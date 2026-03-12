@@ -1,0 +1,6 @@
+framework module MainSDK {
+  umbrella header "MainSDK-umbrella.h"
+
+  export *
+  module * { export * }
+}

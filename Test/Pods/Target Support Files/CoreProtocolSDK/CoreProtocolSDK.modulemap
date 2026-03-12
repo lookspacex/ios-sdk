@@ -1,0 +1,6 @@
+framework module CoreProtocolSDK {
+  umbrella header "CoreProtocolSDK-umbrella.h"
+
+  export *
+  module * { export * }
+}

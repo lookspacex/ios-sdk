@@ -1,0 +1,1 @@
+#import "WeChatPaySDK.h"

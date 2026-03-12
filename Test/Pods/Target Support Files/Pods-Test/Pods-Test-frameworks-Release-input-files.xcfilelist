@@ -1,0 +1,3 @@
+${PODS_ROOT}/Target Support Files/Pods-Test/Pods-Test-frameworks.sh
+${BUILT_PRODUCTS_DIR}/CoreProtocolSDK/CoreProtocolSDK.framework
+${BUILT_PRODUCTS_DIR}/MainSDK/MainSDK.framework

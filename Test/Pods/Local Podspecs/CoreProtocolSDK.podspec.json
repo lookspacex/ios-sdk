@@ -1,0 +1,30 @@
+{
+  "name": "CoreProtocolSDK",
+  "version": "0.1.0",
+  "summary": "Shared protocol SDK.",
+  "description": "Shared protocols for MainSDK and channel SDKs.",
+  "homepage": "https://example.com/coreprotocolsdk",
+  "license": {
+    "type": "MIT",
+    "text": "MIT"
+  },
+  "authors": {
+    "wjf": "wjf@example.com"
+  },
+  "platforms": {
+    "ios": "13.0"
+  },
+  "source": {
+    "path": "."
+  },
+  "source_files": [
+    "CoreProtocolSDK.h",
+    "InternalProtocols.h",
+    "CoreProtocolSDK.m"
+  ],
+  "public_header_files": [
+    "CoreProtocolSDK.h",
+    "InternalProtocols.h"
+  ],
+  "requires_arc": true
+}
