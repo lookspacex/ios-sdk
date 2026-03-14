@@ -1,0 +1,6 @@
+framework module TwoSDK {
+  umbrella header "TwoSDK.h"
+  export *
+
+  module * { export * }
+}
